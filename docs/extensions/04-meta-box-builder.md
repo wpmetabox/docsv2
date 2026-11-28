@@ -254,6 +254,18 @@ Please note that once you take the PHP code and remove the settings from the MB 
 
 In order to do re-edit the field group, we suggest after taking the PHP code, export the field group settings from MB Builder (see the section below). Then whenever you want to edit the field group, just import it back and edit.
 
+## Duplicating field groups
+
+To copy a field group, go to *Meta Box &rarr; Custom Fields*. Move the mouse over the field group title. Then click **Duplicate**.
+
+The plugin makes a copy with all the fields and settings, and opens it in the builder. The copy:
+
+- Has the title "*Original title* (Copy)".
+- Has the ID with the `_copy` suffix, for example `my_fields_copy`.
+- Is a draft. It does not show on any edit screen until you publish it.
+
+You can duplicate custom models, settings pages and relationships in the same way.
+
 ## Export / Import
 
 To export one or more field groups, go to the main screen *Meta Box &rarr; Custom Fields*. Then click the checkboxes next to the field groups' titles you want to export. Then choose **Export** from the Bulk Actions dropdown. Then click **Apply**.

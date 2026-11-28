@@ -119,3 +119,5 @@ For example:
 - Row 1: field 1 (3 columns), field 2 (3 columns), field 3 (3 columns), field 4 (3 columns)
 - Row 2: field 5 (6 columns), field 6 (6 columns)
 - Row 3: field 7 (12 columns)
+
+Columns respond to the width of the meta box, not the width of the screen. When the meta box is narrower than 740px (for example, in the sidebar or in the block editor on a small screen), each field takes the full width and the fields show one below the other. On screens narrower than 783px, fields always take the full width.
