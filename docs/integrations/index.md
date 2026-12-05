@@ -51,10 +51,11 @@ Make your custom fields visible to search engines.
 
 ### Multilingual plugins
 
-Meta Box has built-in integration for these multilingual plugins. Use them to translate values in custom fields.
+Use these plugins to translate values in custom fields.
 
-- [WPML](/integrations/wpml/)
-- [Polylang](/integrations/polylang/)
+- [WPML](/integrations/wpml/) - built-in integration in Meta Box
+- [Polylang](/integrations/polylang/) - built-in integration in Meta Box
+- [MULTIGURA](https://multigura.com/en/compatibility/meta-box/) - official support from MULTIGURA
 
 ### Other plugins
 
