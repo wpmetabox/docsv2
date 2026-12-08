@@ -30,7 +30,12 @@ If the field is cloneable, then the value is stored as a serialized array in a s
 
 :::warning
 
-Meta Box **removes all scripts and iframes** from the value. If you want to enter scripts (like Google Analytics) or embed videos, then you need to [disable sanitization](/sanitization/#bypass-the-sanitization).
+Meta Box filters the HTML before it saves the value:
+
+- Administrators and editors (users with the `unfiltered_html` capability) can save any HTML, including scripts and iframes. This is the same rule as the post content.
+- For other users, Meta Box removes scripts, iframes and other HTML that is not allowed in the post content.
+
+On a multisite, only super admins have the `unfiltered_html` capability. To let other users save scripts or embed videos, [disable sanitization](/sanitization/#bypass-the-sanitization).
 
 :::
 

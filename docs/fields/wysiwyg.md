@@ -51,7 +51,14 @@ This is a sample field settings array when creating this field with code:
 
 ## Data
 
-If `raw` is `true`, this field saves exactly what you enter into the database. Otherwise, it saves the value after applying `wpautop` function.
+If `raw` is `true`, this field does not add paragraph tags to the content. Otherwise, it saves the value after applying the `wpautop` function.
+
+Meta Box also filters the HTML before it saves the value:
+
+- Administrators and editors (users with the `unfiltered_html` capability) can save any HTML, including scripts and iframes. This is the same rule as the post content.
+- For other users, Meta Box removes scripts, iframes and other HTML that is not allowed in the post content.
+
+To let other users save scripts or embed videos, [disable sanitization](/sanitization/#bypass-the-sanitization).
 
 ## Template usage
 

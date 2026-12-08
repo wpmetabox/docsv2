@@ -44,6 +44,18 @@ Right below the templates, go to the **Click here** section to show the code of 
 
 In the **Styling** tab, set up the parameters of the testimonials as you want:
 
+- **Columns**: the number of columns in the grid (1 to 3).
+- **Image Width** and **Image Height**: the size of the images.
+- **Enable Slider**: show the testimonials in a slider, not in a grid.
+
+When you enable the slider, you can also set:
+
+- **Number Slider Items**: the number of items on desktop and on mobile.
+- **Effect**: slide or fade.
+- **Transition speed**: how long the change from one slide to the next takes, in milliseconds. Default: 300.
+- **Display Arrows** and **Display Dots**: show the navigation arrows and dots. You can change their icons, colors and sizes.
+- **Autoplay**: move to the next slide automatically. **Autoplay speed** sets the time between two slides, in milliseconds. Default: 3000.
+
 ![Set up the parameters of the testimonials](https://imgur.elightup.com/WVCHFEi.png)
 
 Finally, don’t forget to click **Publish**.

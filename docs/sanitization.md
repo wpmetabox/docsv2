@@ -16,7 +16,7 @@ To see the list of default sanitize callbacks, please [see the plugin source cod
 
 :::warning
 
-- **Textarea field**: Meta Box **removes all scripts and iframes** from the value. If you want to enter scripts (like Google Analytics) or embed videos, then you need to disable sanitization. See below for details.
+- **Textarea, wysiwyg and block editor fields**: administrators and editors (users with the `unfiltered_html` capability) can save any HTML. For other users, Meta Box removes scripts, iframes and other HTML that is not allowed in the post content. To let these users save scripts or embed videos, disable sanitization. See below for details.
 - **Choice fields**: Meta Box validates the input to make sure it is in the field options.
 - **[Groups](/extensions/meta-box-group/)** are not sanitized due to their complexity.
 

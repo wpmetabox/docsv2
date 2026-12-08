@@ -44,6 +44,8 @@ Field type | Description | Settings inherited from
 `checkbox_tree` | Hierarchical list of checkboxes that allows to select multiple items (select/deselect parent item will show/hide child items). Applied only when the post type is hierarchical (like pages). | [Checkbox list](/fields/checkbox-list/)
 `radio_list` | Flatten list of radio boxes that allows to select only 1 item. | [Radio](/fields/radio/)
 
+When the field type is `select_advanced`, the dropdown shows the featured image next to each post. This works only when the post type supports featured images.
+
 This is a sample field settings array when creating this field with code:
 
 ```php

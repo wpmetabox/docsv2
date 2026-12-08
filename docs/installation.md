@@ -6,11 +6,11 @@ import FAQ from '@site/src/components/FAQ';
 
 ## Requirements
 
-To run Meta Box, we recommend:
+Meta Box needs:
+- WordPress 6.7 or greater
 - PHP 7.4 or greater
-- Latest version of WordPress
 
-Meta Box also works with PHP 7.0 and older versions of WordPress. These versions have reached the official end of life and may expose your site to security vulnerabilities.
+We recommend the latest versions of WordPress and PHP. Old versions do not get security updates.
 
 ## Installing Meta Box
 

@@ -40,6 +40,8 @@ Field type | Description | Settings inherited from
 `checkbox_tree` | Hierarchical list of checkboxes which allows to select multiple items (select/deselect parent item will show/hide child items). Applied only when the post type is hierarchical (like pages). | [Checkbox list](/fields/checkbox-list/)
 `radio_list` | Flatten list of radio boxes which allows to select only 1 item. | [Radio](/fields/radio/)
 
+When the field type is `select_advanced`, the dropdown shows the avatar next to each user.
+
 This is a sample field settings array when creating this field with code:
 
 ```php

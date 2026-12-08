@@ -31,6 +31,12 @@ add_action( 'init', function() {
 ```
 :::
 
+Meta Box sanitizes the value before it saves it, like when users save the field in the admin. It uses the permissions of the current user:
+
+- Textarea, wysiwyg and block editor fields: if the current user can post unfiltered HTML (administrators and editors), Meta Box saves the HTML without filtering. If you save data from an outside source (an import or an API), filter it with `wp_kses_post()` first, or set a custom `sanitize_callback` for the field. To always filter HTML, define `DISALLOW_UNFILTERED_HTML` in `wp-config.php`.
+- Textarea and wysiwyg fields save an empty string when the value is not a string or a number (for example, an array).
+- Media fields (`file_advanced`, `file_upload`, `image_advanced`, `image_upload`, `single_image`, `video`) attach a file to the post only when the current user can edit that file. Code that runs without a logged-in user (WP-CLI, cron, background jobs) must call `wp_set_current_user()` first. If not, Meta Box saves the file IDs, but the files are not attached to the post.
+
 ## Examples
 
 **Setting a field value for a post:**

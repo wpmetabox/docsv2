@@ -14,6 +14,8 @@ Local JSON is part of [Meta Box Builder](https://metabox.io/plugins/meta-box-bui
 
 Meta Box reads those files and registers the items. It does not query the database for them.
 
+When you save an item in the admin, Meta Box writes it to a file named after the item ID, like `my-fields.json`. If another type of item already uses that file name, Meta Box adds the type as a prefix: `field-group-{id}.json`, `settings-page-{id}.json`, `relationship-{id}.json` or `model-{id}.json`.
+
 Local JSON supports:
 
 - Field groups ([Custom Fields](https://metabox.io/plugins/meta-box-builder/))

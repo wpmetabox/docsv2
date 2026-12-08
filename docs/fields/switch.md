@@ -22,6 +22,8 @@ Style | `style` | The switch style. `rounded` (default) or `square`.
 Custom ON status label | `on_label`|The label for "On" status. Can be any HTML. You can set the text "Enable" or a check icon like `<i class="dashicons dashicons-yes"></i>`. When this setting is set to empty string, it displays a style like iOS switch.
 Custom OFF status label | `off_label`|Similar to the above but for the "Off" status.
 
+To lock the switch, turn on the **Disabled** [setting](/field-settings/) (`'disabled' => true` in code). A disabled switch looks dimmed, and users cannot click it.
+
 This is a sample field settings array when creating this field with code:
 
 ```php

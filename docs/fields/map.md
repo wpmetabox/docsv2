@@ -39,7 +39,11 @@ The `address_field` can also be a list of multiple field IDs, separated by comma
 - Autocomplete will not work. Instead, the plugin combines the values from those fields to search for the location and updates the map whenever any field changes.
 
 :::warning
-Don't forget to enable the **Geocoding API** in your Google Cloud project - it's required for the autocomplete feature!
+In your Google Cloud project, enable these APIs:
+
+- **Maps JavaScript API** to show the map.
+- **Places API (New)** for address autocomplete. New Google Cloud projects cannot use the legacy Places API.
+- **Geocoding API** to find the location from the address.
 :::
 
 Example field setup in code:

@@ -295,6 +295,13 @@ Re-Order Terms | Order terms of this taxonomy using a drag and drop interface. [
 
 If you're familiar with PHP, you might want to get the PHP code to register the taxonomy. To do that, click the **Get PHP Code** button and copy the generated code. Then can insert it into your theme's `functions.php` file (or your plugin's file). After inserting, you can deactivate the extension to make your site a little bit faster.
 
+## Viewing post types and taxonomies
+
+The lists at **Meta Box » Post Types** and **Meta Box » Taxonomies** show the main settings of each item, so you do not have to open it:
+
+- Post types: **Slug**, **Public**, **Hierarchical**, **Block Editor** and **Archive**.
+- Taxonomies: **Slug**, **Public**, **Hierarchical** and **Post Types**.
+
 ## Removing the post type slug from URLs
 
 WordPress adds the post type slug to the URL of each post, for example `https://example.com/book/the-hobbit/`. You can remove the slug to make the URL shorter, for example `https://example.com/the-hobbit/`.
