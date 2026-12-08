@@ -6,9 +6,9 @@ With Meta Box, you can add custom attributes for inputs like text, URL, email fi
 
 ## How to add custom attributes to fields
 
-To add custom attributes to the fields, click the **Advanced** tab in the field settings, and click the **Add New** button under **Custom HTML5 Attributes**:
+To add custom attributes to a field, open the **Advanced** section of the field. Then click **+ Add New** under **Custom attributes**:
 
-![custom input attributes](https://imgur.elightup.com/IFiPfAr.png)
+![Add a custom attribute to a field](img/custom-attributes.webp)
 
 Then add your attribute name and value.
 

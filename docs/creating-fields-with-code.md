@@ -231,7 +231,7 @@ Below is the list of settings with a brief description. The keys are for referen
 
   <TabItem value="general" label="General">
 
-![general settings](https://imgur.elightup.com/MJ3JRiT.png)
+![The General section of a field in MB Builder](img/field-settings-general.webp)
 
 Name | Key | Description
 --- | --- | ---
@@ -258,7 +258,7 @@ Add more text | `add_button`|The text for **Add more** clone button. Optional. D
 
   <TabItem value="advanced" label="Advanced">
 
-![advanced settings](https://imgur.elightup.com/jX7YDH3.png)
+![The Advanced section of a field in MB Builder](img/field-settings-advanced.webp)
 
 Name | Key | Description
 --- | --- | ---

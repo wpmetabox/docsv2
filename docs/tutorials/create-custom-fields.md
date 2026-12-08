@@ -1,12 +1,6 @@
 ---
 title: Creating and configuring custom fields
 ---
-import LiteYouTubeEmbed from 'react-lite-youtube-embed';
-import 'react-lite-youtube-embed/dist/LiteYouTubeEmbed.css';
-
-## Video version
-
-<LiteYouTubeEmbed id='_DaFUt92kYY' />
 
 ## Preparation
 

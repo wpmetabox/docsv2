@@ -16,9 +16,9 @@ This type of validation uses browser validation, thus the UI and the error messa
 
 :::
 
-When editing a field, switch to the **Advanced** tab, and scroll down to the **Custom HTML5 attributes**. Then click **Add New** button to add a new rule.
+When editing a field, open the **Advanced** section and scroll down to **Custom attributes**. Then click **+ Add New** to add a new rule.
 
-![validation with html5 attributes](https://imgur.elightup.com/Cewt9OG.png)
+![Select an HTML5 attribute for validation](img/validation-html5.webp)
 
 In the **Key** input box, you can select any rule from the dropdown (if you do not see the dropdown, press the down arrow button), or enter the attribute name manually. And then enter the desired value in the **Value** input box.
 
@@ -60,9 +60,9 @@ If you prefer to [use code to create fields](/creating-fields-with-code/), add p
 
 For more advanced validation, including new rules and custom error messages, you might want to use the validation module, powered by the popular [jQuery validation plugin](https://jqueryvalidation.org/). It comes bundled with a useful set of validation methods and an API to write your own methods. All methods come with default error messages in English and translations into 37 other languages.
 
-To define validation rules, switch to the **Advanced** tab, and scroll down to the **Validation**. Then click **Add New** button to add a new rule.
+To define validation rules, open the **Validation** section of the field. Then click **+ Add New** to add a new rule.
 
-![validation with validation library](https://imgur.elightup.com/qAvW1LC.png)
+![Add a validation rule with a custom error message](img/validation-rules.webp)
 
 For each rule, the list of types is available as a dropdown, so you can select it. Depending on the rule type, you can enter a value and/or custom error message.
 

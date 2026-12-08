@@ -32,7 +32,7 @@ You can also submit data to a [MB Custom Table](/extensions/mb-custom-table/) mo
 
 If you're using [MB Builder](/extensions/meta-box-builder/), go to **Meta Box > Custom Fields** admin page and copy the content in the **Shortcode** column for the field group that you created:
 
-![Copy submission form shortcode in MB Builder](https://imgur.elightup.com/sfeWhBA.png)
+![The Shortcode column in the field group list](img/frontend-form-shortcode.webp)
 
 Below is the list of the settings. The attribute is used for the shortcode.
 

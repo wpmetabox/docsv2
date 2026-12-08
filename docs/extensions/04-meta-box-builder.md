@@ -280,7 +280,7 @@ You can duplicate custom models, settings pages and relationships in the same wa
 
 To export one or more field groups, go to the main screen *Meta Box &rarr; Custom Fields*. Then click the checkboxes next to the field groups' titles you want to export. Then choose **Export** from the Bulk Actions dropdown. Then click **Apply**.
 
-![export field groups](https://imgur.elightup.com/r1moj0S.png)
+![Export field groups with the Bulk actions dropdown](img/builder/builder-export.webp)
 
 Or you can export individual field group by clicking on **Export** link when hover the mouse over the field group title:
 
@@ -291,10 +291,6 @@ To import field groups, select the *Import* button at the top of the page. Then 
 ![import field groups](img/builder/import.png)
 
 For detailed instruction, please see [this tutorial](https://metabox.io/export-import-custom-fields-meta-box-builder/).
-
-Video tutorial:
-
-<LiteYouTubeEmbed id='BGVY-5W6d7g' />
 
 ## Creating Gutenberg blocks
 
@@ -475,12 +471,6 @@ function your_prefix_parse_field_settings( $field_settings ) {
 	return $field_settings;
 }
 ```
-
-## Video tutorial
-
-Here is a quick video showing how to use the MB Builder to create custom fields in WordPress:
-
-<LiteYouTubeEmbed id='_DaFUt92kYY' />
 
 ## Upgrade
 

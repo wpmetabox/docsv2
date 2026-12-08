@@ -24,9 +24,9 @@ To see the list of default sanitize callbacks, please [see the plugin source cod
 
 ## Bypass the sanitization
 
-If you do not want to sanitize the input value for a specific field (we do not encourage this, obviously), then go to the **Advanced** tab and set **Custom sanitize callback** to "none":
+If you do not want to sanitize the input value for a specific field (we do not encourage this, obviously), then open the **Advanced** section of the field and set **Custom sanitize callback** to "none":
 
-![disable sanitization](https://imgur.elightup.com/hqzOpTt.png)
+![Set Custom sanitize callback to none](img/sanitize-none.webp)
 
 In this case, whatever users input will be saved.
 
@@ -51,9 +51,9 @@ If you use code, then set `'sanitize_callback' => 'none'` in the [field settings
 
 ## Custom sanitize callback
 
-To provide a custom sanitize callback for a field, please enter a function name to the **Custom sanitize callback** settings in the **Advanced** tab when editing a field.
+To provide a custom sanitize callback for a field, enter a function name in **Custom sanitize callback**, in the **Advanced** section of the field.
 
-![custom sanitizate callback](https://imgur.elightup.com/NnS4XAC.png)
+![Enter a custom sanitize callback](img/sanitize-custom.webp)
 
 And do not forget to define the function in your theme or plugin.
 

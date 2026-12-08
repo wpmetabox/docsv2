@@ -19,11 +19,11 @@ Custom post types are different types of content in WordPress. You should consid
 
 Creating custom post types is done easily with the [MB Custom Post Types & Custom Taxonomies](/extensions/mb-custom-post-type/) extension. This extension is already bundled in [Meta Box Lite](https://metabox.io/lite/), [Meta Box AIO](/extensions/meta-box-aio/), or you can install it for free from [WordPress.org](https://wordpress.org/plugins/mb-custom-post-type/).
 
-To create a new custom post type, go to **Meta Box** » **Post Types** » **New Post Type**:
+To create a new custom post type, go to **Meta Box** » **Post Types** and click **Add New Post Type**:
 
-![create a new custom post type](https://imgur.elightup.com/Z7h0zMP.png)
+![The Post Types screen with the Add New Post Type button](extensions/img/cpt/cpt-list.webp)
 
-There are several settings divided into tabs. In most cases, you only need to enter the plural name, singular name, and slug in the **General** tab and click the **Publish** button to register the post type.
+There are several settings divided into tabs. In most cases, you only need to enter the plural name, singular name, and slug in the **General** tab. Then click **Save Changes** to register the post type.
 
 :::info Settings
 
@@ -37,11 +37,11 @@ When you have a lot of posts of a custom post type, you might want to categorize
 
 Taxonomies in WordPress are a mechanism for grouping posts, like category and tag. In the example above, "genre" and "artist" are custom taxonomies for the custom post type "music album".
 
-To create a new custom taxonomy, go to **Meta Box » Taxonomies** and click **Add New**:
+To create a new custom taxonomy, go to **Meta Box » Taxonomies** and click **Add New Taxonomy**:
 
-![create a new taxonomy](https://imgur.elightup.com/K0mVDFp.png)
+![The Taxonomies screen with the Add New Taxonomy button](extensions/img/cpt/taxonomy-list.webp)
 
-There are several settings divided into tabs. In most cases, you only need to enter the plural name, singular name, and slug in the **General** tab and click the **Publish** button to register the taxonomy.
+There are several settings divided into tabs. In most cases, you only need to enter the plural name, singular name, and slug in the **General** tab. Then click **Save Changes** to register the taxonomy.
 
 :::info Settings
 

@@ -14,7 +14,7 @@ Below is the list of common field settings with a brief description. The keys ar
 
   <TabItem value="general" label="General">
 
-![general settings](https://imgur.elightup.com/MJ3JRiT.png)
+![The General section of a field in MB Builder](img/field-settings-general.webp)
 
 Name | Key | Description
 --- | --- | ---
@@ -43,7 +43,7 @@ Hide from REST API | `hide_from_rest`|Whether to hide the field from REST API re
 
   <TabItem value="advanced" label="Advanced">
 
-![advanced settings](https://imgur.elightup.com/jX7YDH3.png)
+![The Advanced section of a field in MB Builder](img/field-settings-advanced.webp)
 
 Name | Key | Description
 --- | --- | ---

@@ -12,13 +12,9 @@ The difference between Meta Box and other plugins is that the clone feature can 
 
 ## Making a field cloneable
 
-When editing a field, turn on this **Cloneable** option in the settings of the field:
+When editing a field, click **Cloneable** at the top of the field settings. Then turn on **Make the field cloneable**. The other clone settings are in the same popup.
 
-![enable clone feature](https://imgur.elightup.com/KbnSFBe.png)
-
-After turning on the Cloneable option, other clone settings will appear.
-
-![other clone settings](https://imgur.elightup.com/uhhImkb.png)
+![The clone settings of a field](img/cloneable-settings.webp)
 
 :::info
 
@@ -30,14 +26,14 @@ No matter what you are using the UI or code, this is a brief description of the 
 
 Settings|Key|Description
 ---|---|---
-Cloneable|`clone`|Make the field cloneable? `true` or `false` (default). Optional.
-Sortable|`sort_clone`|Allow to drag-and-drop sort clones. `true` or `false` (default).
-Clone default value|`clone_default`|Clone the default value of the field? `true` or `false` (default).
-Clone as multiple|`clone_as_multiple`| Whether to store cloned values in multiple rows in the database
-Max number of clones|`max_clone`|Limit the number of clones. Must be greater than 2. Optional.
-Min number of clones|`min_clone`|Minimum number of clones. Optional.
+Make the field cloneable|`clone`|Make the field cloneable? `true` or `false` (default). Optional.
+Allow to reorder clones|`sort_clone`|Allow to drag-and-drop sort clones. `true` or `false` (default).
+Set default values for new clones|`clone_default`|Clone the default value of the field? `true` or `false` (default).
+Save in multiple rows|`clone_as_multiple`| Whether to store cloned values in multiple rows in the database
+Number of clones (max)|`max_clone`|Limit the number of clones. Must be greater than 2. Optional.
+Number of clones (min)|`min_clone`|Minimum number of clones. Optional.
 Add more text|`add_button`|The text for **Add more** clone button. Optional. Default "+ Add more".
-Clone empty start|`clone_empty_start`|Allows no fields except the **Add more** button to show up. `true` or `false` (default). Optional.
+Start with no inputs|`clone_empty_start`|Allows no fields except the **Add more** button to show up. `true` or `false` (default). Optional.
 
 After saving the field group, in the post editor, you will see an **+ Add more** button below the field input. Clicking it allows you to enter more values:
 
@@ -110,9 +106,7 @@ $query = new WP_Query( $args );
 
 Then it does not work.
 
-To solve this problem, you need to enable the **Clone as multiple** settings for the field.
-
-![Enable the Clone as multiple settings](https://imgur.elightup.com/D2gGXup.png)
+To solve this problem, click **Cloneable** in the field settings and turn on **Save in multiple rows**.
 
 With that, Meta Box will **save cloneable values in multiple rows in the database**, where each row contains one value. That means if `start_date` has 2 values `['2019-05-01', '2019-04-30']`, it will be saved in 2 rows in the database, one for `2019-05-01` and one for `2019-04-30`. The data is **not serialized** anymore. And thus, your above query will work!
 

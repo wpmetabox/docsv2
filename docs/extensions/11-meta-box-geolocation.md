@@ -199,29 +199,25 @@ This feature is available for **Google Maps** only.
 
 ### Custom binding
 
-Let's say we have a field with id `dummy_field`, this field ID is not in the *address component* list so the plugin won't auto-populate data to it. To make the plugin auto-populate data (`administrative_area_level_1`) to that field, add the following parameter to the field:
+Let's say we have a field with id `dummy_field`, this field ID is not in the *address component* list so the plugin won't auto-populate data to it. To make the plugin auto-populate data (`administrative_area_level_1`) to that field, add a `binding` setting to the field.
 
-With MB Builder:
+With MB Builder, open the **Advanced** section of the field. Under **Custom settings**, click **+ Add New**. Then enter `binding` as the key and `administrative_area_level_1` as the value:
 
-![custom binding](https://imgur.elightup.com/DuvReWa.png)
+![Add the binding setting in MB Builder](img/geolocation-binding.webp)
 
-or with code:
+With code:
 
 ```php
 'binding' => 'administrative_area_level_1', // returns 'Queensland'
 ```
 
-You can tell that field to use the short version by prepending the `short:` keyword:
-
-![custom binding short](https://imgur.elightup.com/Q3mXgMP.png)
+You can tell that field to use the short version by prepending the `short:` keyword. In MB Builder, enter `short:administrative_area_level_1` as the value.
 
 ```php
 'binding' => 'short:administrative_area_level_1', // returns 'QLD'
 ```
 
-You can also merge two fields, and add any character you want to bind to that field. Like so:
-
-![merge fields](https://imgur.elightup.com/iowxhWs.png)
+You can also merge two fields, and add any character you want to bind to that field. In MB Builder, enter the expression below as the value:
 
 ```php
 'binding' => 'city + " " + country', // returns QLD Australia
@@ -231,11 +227,9 @@ You can also merge two fields, and add any character you want to bind to that fi
 
 In case you have multiple "groups" of address fields, such as address details for head office and address details for a company branch. In each group, there is an autocomplete address field. And it will auto-populate only fields in the group, e.g. the address for head office only populates the fields in the head office group, not in the company branch.
 
-In this case, please set another attribute `'address_field' => 'address_id'` for *each* field in the group. See an example code below:
+In this case, please set another attribute `'address_field' => 'address_id'` for *each* field in the group. In MB Builder, add it as a custom setting with the key `address_field` and the ID of the address field as the value, the same way as `binding` above.
 
-![specify address field](https://imgur.elightup.com/azK52Y5.png)
-
-If you do with code, then your field group looks like this:
+With code, your field group looks like this:
 
 ```php
 /**

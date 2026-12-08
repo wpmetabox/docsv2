@@ -13,11 +13,11 @@ This extension helps you create custom post types and custom taxonomies with a u
 
 ## Creating post types
 
-To create a new custom post type, go to **Meta Box » Post Types** and click **New Post Type**:
+To create a new custom post type, go to **Meta Box » Post Types** and click **Add New Post Type**:
 
-![create a new custom post type](https://imgur.elightup.com/3GKvMnb.png)
+![The Post Types screen with the Add New Post Type button](img/cpt/cpt-list.webp)
 
-There are several settings divided into tabs. In most cases, you only need to enter the plural name, singular name, and slug in the **General** tab and click the **Publish** button to register the post type.
+There are several settings divided into tabs. In most cases, you only need to enter the plural name, singular name, and slug in the **General** tab. Then click **Save Changes** to register the post type.
 
 ### Post type settings
 
@@ -25,20 +25,27 @@ If you want to customize the post type such as changing the menu icon or disabli
 
 :::tip
 
-From our experience, the most important settings are in the **Advanced** tab.
+From our experience, the most important settings are in the **General** and **Advanced** tabs.
 
 :::
 
 <Tabs>
   <TabItem value="general" label="General" default>
 
-![creating a post type](https://imgur.elightup.com/GhMqEU4.png)
+![The General tab of a post type](img/cpt/cpt-general.webp)
 
 Name | Description
 ---|---
 Plural name | General name for the post type, usually plural. Required.
 Singular name | Name for one object of this post type. Required.
 Slug | Post type key. Must not exceed 20 characters and may only contain lowercase alphanumeric characters, dashes, and underscores.
+Public | Whether a post type is intended for use publicly either via the admin interface or by front-end users.
+Hierarchical | Whether the post type is hierarchical (e.g. page). Default false.
+Enable block editor? | Use the block editor (Gutenberg) for this post type. This also shows the post type in the REST API.
+Show in admin menu | Where to show the post type in the admin menu: as a top-level menu, as a submenu of another menu, or not at all.
+Show menu after | The position in the admin menu where the post type shows.
+Icon type | The type of the menu icon: Dashicons, Font Awesome, SVG, or a custom URL.
+Menu icon | The icon for the admin menu.
 
 When entering a singular name for the post type, the slug is automatically generated. You can manually change the slug if necessary.
 
@@ -48,7 +55,7 @@ When entering a singular name for the post type, the slug is automatically gener
 
 Labels are automatically generated from the post type's plural and singular names.
 
-![label settings](https://imgur.elightup.com/h3pXR2Y.png)
+![The Labels tab of a post type](img/cpt/cpt-labels.webp)
 
 Name | Description
 ---|---
@@ -86,22 +93,16 @@ Item updated | Label used when an item is updated. Default is 'Post updated.' / 
 
   <TabItem value="advanced" label="Advanced">
 
-![advanced settings](https://imgur.elightup.com/AzdNBWH.png)
+![The Advanced tab of a post type](img/cpt/cpt-advanced.webp)
 
 Name | Description
 ---|---
 Description | A short descriptive summary of what the post type is.
-Public | Whether a post type is intended for use publicly either via the admin interface or by front-end users. Default false.
-Hierarchical | Whether the post type is hierarchical (e.g. page). Default false.
 Exclude from search | Whether to exclude posts with this post type from front-end search results. Default is the opposite value of the public settings.
 Publicly queryable | Whether queries can be performed on the front end for the post type as part of `parse_request()`. Default is inherited from the public settings.
 Show UI | Whether to generate and allow a UI for managing this post type in the admin. Default is the value of the public settings.
-Show in menu | Where to show the post type in the admin menu.
-Menu position after | The position in the menu order the post type should appear.
-Menu icon | The URL to the icon to be used for this menu (Dashicons).
 Show in nav menus | Makes this post type available for selection in navigation menus. Default is the value of the public settings.
 Show in admin bar | Makes this post type available via the admin bar. Default is the value of show in menu settings.
-Show in REST | Whether to include the post type in the REST API. Set this to true for the post type to be available in the block editor.
 REST API base slug | Custom base URL of REST API route. Default is the post type slug.
 Capability type | The string to use to build the read, edit, and delete capabilities. Default 'post'.
 Has archive | Whether there should be post type archives. Will generate the proper rewrite rules if the rewrite settings are enabled. Default false.
@@ -118,7 +119,7 @@ Delete with user | Whether to delete posts of this type when deleting a user.
 
 These are core features the post type supports.
 
-![supports settings](https://imgur.elightup.com/Fk9dp5w.png)
+![The Supports tab of a post type](img/cpt/cpt-supports.webp)
 
 Name | Description
 ---|---
@@ -140,7 +141,7 @@ Post formats | Enable post format for posts
 
 This is the list of taxonomies that are registered for the post type. Select the taxonomies you want to use for the post type.
 
-![taxonomies settings](https://imgur.elightup.com/aggYlsw.png)
+![The Taxonomies tab of a post type](img/cpt/cpt-taxonomies.webp)
 
   </TabItem>
 
@@ -160,15 +161,15 @@ Remove post type slug from URL | Change single post URLs from `/post-type/post-n
 
 ### Getting PHP code
 
-If you're familiar with PHP, you might want to get the PHP code to register the post type. To do that, click the **Get PHP Code** button and copy the generated code. Then can insert it into your theme's `functions.php` file (or your plugin's file). After inserting, you can deactivate the extension to make your site a little bit faster.
+If you're familiar with PHP, you might want to get the PHP code to register the post type. To do that, click the **Get PHP Code** tab (the `<>` icon on the right of the tabs) and copy the generated code. Then can insert it into your theme's `functions.php` file (or your plugin's file). After inserting, you can deactivate the extension to make your site a little bit faster.
 
 ## Creating taxonomies
 
-To create a new custom taxonomy, go to **Meta Box » Taxonomies** and click **Add New**:
+To create a new custom taxonomy, go to **Meta Box » Taxonomies** and click **Add New Taxonomy**:
 
-![create a new taxonomy](https://imgur.elightup.com/zKK4f87.png)
+![The Taxonomies screen with the Add New Taxonomy button](img/cpt/taxonomy-list.webp)
 
-There are several settings divided into tabs. In most cases, you only need to enter the plural name, singular name, and slug in the **General** tab and click the **Publish** button to register the taxonomy.
+There are several settings divided into tabs. In most cases, you only need to enter the plural name, singular name, and slug in the **General** tab. Then click **Save Changes** to register the taxonomy.
 
 The settings are similar to creating post types above.
 
@@ -178,7 +179,7 @@ If you want to customize the taxonomy such as setting the hierarchy or showing i
 
 :::tip
 
-From our experience, the most important settings are in the **Advanced** tab.
+From our experience, the most important settings are in the **General** and **Advanced** tabs.
 
 :::
 
@@ -186,13 +187,16 @@ From our experience, the most important settings are in the **Advanced** tab.
 <Tabs>
   <TabItem value="general" label="General" default>
 
-![create taxonomies](https://imgur.elightup.com/yy7wy9w.png)
+![The General tab of a taxonomy](img/cpt/taxonomy-general.webp)
 
 Name | Description
 ---|---
 Plural name | General name for the taxonomy, usually plural. Required.
 Singular name | Name for one object of this taxonomy. Required.
 Slug | Taxonomy key, must not exceed 32 characters and may only contain lowercase alphanumeric characters, dashes, and underscores.
+Public | Whether a taxonomy is intended for use publicly either via the admin interface or by front-end users.
+Hierarchical | Whether the taxonomy is hierarchical (e.g. category). Default false.
+Associated post types | The post types that use the taxonomy.
 
 When entering a singular name for the taxonomy, the slug is automatically generated. You can manually change the slug if necessary.
 
@@ -202,7 +206,7 @@ When entering a singular name for the taxonomy, the slug is automatically genera
 
 Labels are automatically generated from the taxonomy's plural and singular names.
 
-![taxonomy label settings](https://imgur.elightup.com/LtuXkrh.png)
+![The Labels tab of a taxonomy](img/cpt/taxonomy-labels.webp)
 
 Name | Description
 ---|---
@@ -232,14 +236,12 @@ Menu name | Label for the tab in the admin menu.
 
   <TabItem value="advanced" label="Advanced" default>
 
-![ taxonomy advanced settings](https://imgur.elightup.com/dOCcR5d.png)
+![The Advanced tab of a taxonomy](img/cpt/taxonomy-advanced.webp)
 
 Name | Description
 ---|---
 Description | A short descriptive summary of what the taxonomy is for.
-Public | Whether a taxonomy is intended for use publicly either via the admin interface or by front-end users.
 Public queryable| Whether the taxonomy is publicly queryable. If not set, the default is inherited from the public settings.
-Hierarchical | Whether the taxonomy is hierarchical. Default false.
 Show UI | Whether to generate and allow a UI for managing terms in this taxonomy in the admin. If not set, the default is inherited from the public settings (default true).
 Show in menu | Whether to show the taxonomy in the admin menu. If true, the taxonomy is shown as a submenu of the object type menu. If false, no menu is shown. The show UI settings must be true. If not set, default is inherited from the show UI settings.
 Show in nav menus | Makes this taxonomy available for selection in navigation menus. If not set, the default is inherited from the public settings.
@@ -254,14 +256,6 @@ Prepended permalink structure | Should the permastruct be prepended. Default tru
 Hierarchical URL | Either hierarchical rewrite tag or not. Default false.
 Query var | Sets the query var key (taxonomy slug) for this taxonomy.
 Sort | Whether terms in this taxonomy should be sorted.
-
-  </TabItem>
-
-  <TabItem value="post type" label="Post types" default>
-
-This is the list of post types that are connected with the taxonomy. Select the post types you want to connect to the taxonomy.
-
-![post types settings](https://imgur.elightup.com/MQCmchM.png)
 
   </TabItem>
 
@@ -293,7 +287,7 @@ Re-Order Terms | Order terms of this taxonomy using a drag and drop interface. [
 
 ### Getting PHP code​
 
-If you're familiar with PHP, you might want to get the PHP code to register the taxonomy. To do that, click the **Get PHP Code** button and copy the generated code. Then can insert it into your theme's `functions.php` file (or your plugin's file). After inserting, you can deactivate the extension to make your site a little bit faster.
+If you're familiar with PHP, you might want to get the PHP code to register the taxonomy. To do that, click the **Get PHP Code** tab (the `<>` icon on the right of the tabs) and copy the generated code. Then can insert it into your theme's `functions.php` file (or your plugin's file). After inserting, you can deactivate the extension to make your site a little bit faster.
 
 ## Viewing post types and taxonomies
 
