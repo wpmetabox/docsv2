@@ -71,6 +71,16 @@ All field settings are divided into some sections: General, Appearance, Conditio
 
 Note that: plugins and developers might add more settings for fields. We'll see how to do that later in this docs.
 
+### Copying conditional logic
+
+When many fields use the same conditional logic, copy the rules from one field and paste them into other fields. Requires the [MB Conditional Logic](/extensions/meta-box-conditional-logic/) extension.
+
+1. Open the field options menu (the **⋮** icon) of the field that has the rules, in the toolbar or in the **Structure** panel.
+2. Click **Copy conditional logic**.
+3. Open the options menu of the other field and click **Paste conditional logic**.
+
+Pasting replaces the conditional logic of that field. You can paste into a field in another field group. If the field groups use different field ID prefixes, the plugin changes the prefix of field IDs in the rules to the prefix of the new field group.
+
 ## Field group settings
 
 The field group settings are put in the tab **Settings** panel:
@@ -82,7 +92,7 @@ There are several settings:
 * Location: where you select this field group is for posts, terms, users, comments, blocks or settings pages. For each object type, you'll be able to select corresponding post types, taxonomies or settings pages. Please note that it's required to install and activate corresponding extensions: [MB Term Meta](/extensions/mb-term-meta/), [MB User Meta](/extensions/mb-term-meta/), [MB Comment Meta](https://metabox.io/plugins/mb-comment-meta/), [MB Blocks](/extensions/mb-blocks/), and [MB Settings Page](/extensions/mb-settings-page/). In there, the Advanced rules allows you to add advanced rules for which category, post, user, ... the field group appears for. Requires the [MB Include Exclude](/extensions/meta-box-include-exclude/) extension.
 * Toggle rules: select which conditions to show or hide the field group. Requires the [MB Show Hide](/extensions/meta-box-show-hide/) extension.
 * Conditional Logic: setup the conditional logic rules to toggle the field group based on other fields' values. Requires the [MB Conditional Logic](/extensions/meta-box-conditional-logic/) extension.
-* Post settings, such as context, priority if you select the location is for posts.
+* Post settings, such as context, priority and order if you select the location is for posts. **Order** is a number (default `0`). When several field groups have the same context and priority, groups with lower numbers show first. If a user drags the boxes on the edit screen, the user's order is used instead. Settings pages also have the **Order** setting.
 * Custom block settings, such as block icon, render callback if you select the location is for blocks, which means creating custom Gutenberg blocks. Requires [MB Blocks](/extensions/mb-blocks/) extension. See the **Create Gutenberg blocks** section below.
 * Tab style and default active tab: these are the settings for [MB Tabs](/extensions/meta-box-tabs/) extension.
 * Custom table settings for [MB Custom Table](/extensions/mb-custom-table/): table name, table prefix, and auto-create. Use **Edit columns** to set SQL types and indexes. The builder suggests a type from each field. See [Recommended SQL column types](/extensions/mb-custom-table/#recommended-sql-column-types). If you save without editing columns, missing columns are added as `TEXT`.
