@@ -76,15 +76,13 @@ To begin, we need to create a "view". A "view" is a template where we show our f
 
 On the edit view screen, enter the view title. To insert a field to the template, click the **Insert Field** button, which opens a panel with all the available fields:
 
-![Click to the Insert Field button, which opens a panel with all the available fields](https://imgur.elightup.com/1IPcVPr.png)
+![The Insert Field panel shows the fields of the Event details field group](img/views/insert-field.webp)
 
-You will see other WordPress fields as well such as post title or post content. For the custom fields we created, just choose one and click on its name on the list.
-
-![For the custom fields we created, just choose one and click on its name on the list](https://imgur.elightup.com/wydo9s9.png)
+You will see other WordPress fields as well such as post title or post content. The custom fields we created are under the field group name (**Event details**). Click a field name to insert it.
 
 For some kinds of data, Meta Box may offer some options for the output. It will show a popup asking for the output format as follows:
 
-![selecting a date format](https://imgur.elightup.com/OPXkorx.png)
+![Select a date format for the field](img/views/field-options.webp)
 
 Choose an output format from the dropdown and click the Insert button to insert the field to the template. After that, you will see the template now has the following text:
 
@@ -92,14 +90,12 @@ Choose an output format from the dropdown and click the Insert button to insert 
 {{ post.datetime | date( 'F j, Y' ) }}
 ```
 
-![Choose an output format from the dropdown, and the text is displayed in the template](https://imgur.elightup.com/S0YCRfH.png)
+![The field is inserted in the template](img/views/field-inserted.webp)
 
 That is the value of the field which will be displayed on the front end. However, displaying only text might be confusing, so we will add a label for it by adding the `<strong>Date and time:</strong>` before the text and wrap it in a paragraph (between `<p>` and `</p>` tags) to add some space. The template now looks like:
 
 ```html
-<p>
-	<strong>Date and time:</strong> {{ post.datetime | date( 'F j, Y' ) }}
-</p>
+<p><strong>Date and time:</strong> {{ post.datetime | date( 'F j, Y' ) }}</p>
 ```
 
 :::tip
@@ -110,17 +106,17 @@ You can use any HTML tags and/or WordPress shortcodes in the view template.
 
 Now repeat the process for other fields: location and map. For map, as it is displayed as an Open Street Maps, we will need to change the HTML a little bit to put it below the label:
 
-![template for the event post type](https://imgur.elightup.com/TeWN22i.png)
+![The view template for events](img/views/event-template.webp)
 
 Now you need to set up the view to display below the post content of the event page in the **Settings** box as follows:
 
-![view settings](https://imgur.elightup.com/U3kJnLe.png)
+![The view settings: show the view after the content of events](img/views/event-settings.webp)
 
-Finally, click the **Publish** button to finish.
+Finally, click **Save changes**.
 
 Now go to the event page on the front end and you will see the custom fields that we created:
 
-![view event details on the front end](https://imgur.elightup.com/iOAEwBT.png)
+![The event details on the front end](img/views/event-frontend.webp)
 
 :::info
 

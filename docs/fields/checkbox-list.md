@@ -85,37 +85,21 @@ Note that this field stores the **values**, not labels.
 
 **Displaying selected values or labels:**
 
-In the view, click on the **Insert Field** button.
+In the view, click the **Insert Field** button. Then find the field in the list on the right, under its field group:
 
-![Go to Views and click on the Insert Field button](https://imgur.elightup.com/J74Rkam.png)
+![Find the checkbox list field in the Insert Field panel](../img/views/checkbox-list-find.webp)
 
-Find the name of the created field on the list on the right sidebar.
+Click the field name. A popup asks for the output: the **Value** or the **Label** of the selected choices:
 
-![Find the name of the created field on the list on the right sidebar](https://imgur.elightup.com/rEK9Eqm.png)
+![Select Value or Label to output](../img/views/checkbox-list-output.webp)
 
-There will be two options to output the data, they are the value and label of the choices that we input in the field.
+Click **Insert**. MB Views adds a loop to the template. To show both values and labels, insert the field twice: once with **Value** and once with **Label**:
 
-Just choose one to output only the values, or only the labels. In the event that you want to display both of them, just insert the field twice.
-
-![choose one option to output only the values, or only the labels](https://imgur.elightup.com/cI8asuN.png)
-
-Then the code will be like this:
-
-![The code to display selected values](https://imgur.elightup.com/Oaan9xt.png)
-
-Display only the labels:
-
-![Display only the labels](https://imgur.elightup.com/QnDwhsM.gif)
-
-Display both values and labels:
-
-![Display both values and labels](https://imgur.elightup.com/2dPnl1G.gif)
+![The code to display the values and the labels](../img/views/checkbox-list-code.webp)
 
 **Displaying cloneable values:**
 
-No matter if the field is cloneable or not, the operation to display data from the field will be the same. The difference is just in the generated code.
-
-![Displaying cloneable values](https://imgur.elightup.com/mmnSFFj.gif)
+If the field is cloneable, insert it the same way. MB Views generates a loop for the clones in the template.
 
 ### Using PHP
 

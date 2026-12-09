@@ -201,7 +201,7 @@ PHP functions need to be prefixed with `mb.` to be used in the view.
 
 Set the view's type to `Block` and name to `testimonial`. Then save the view.
 
-![Settings](https://imgur.elightup.com/UzauX1A.png)
+![Set the view type to Block and the name to testimonial](img/views/block-settings.webp)
 
 ### Block styles and scripts
 
