@@ -14,9 +14,9 @@ Then go to **Meta Box » License**, enter your license key and click **Save Chan
 
 ![entering meta box license key](https://imgur.elightup.com/vybVU36.png)
 
-From now on, when WordPress checks for new versions of plugins, it also checks for new versions of Meta Box extensions. If there is any new update, you will see this:
+From now on, when WordPress checks for new versions of plugins, it also checks for new versions of Meta Box extensions. If there is a new version, you will see a notice on the **Plugins** page:
 
-![New versions](https://imgur.elightup.com/Gul7JuL.png)
+![A notice about a new version of MB Builder on the Plugins page](img/update-notice.webp)
 
 Then you can update the extensions the same way as for other plugins by clicking the **Update now** link.
 
