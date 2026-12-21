@@ -19,12 +19,12 @@ Besides the [common settings](/field-settings/), this field has the following sp
 
 Name | Key | Description
 --- | --- | ---
-Choices | `options` | List of choices, each per line. If you need to set values and labels, use the format "value: Label" for each choice.<br />When using with code, this setting is an array of `'value' => 'Label'`.
+Choices | `options` | List of choices, each per line. If you need to set values and labels, use the format "value: Label" for each choice.<br />When using with code, this setting is an array of `'value' => 'Label'`. Nested arrays create [option groups](#option-groups).
 Multiple | `multiple` | Whether to allow select multiple values? `true` or `false` (default).
 Placeholder | `placeholder` | The placeholder text.
 Display "Toggle All" button | `select_all_none` | Display "Toggle All" button to quickly toggle choices. Applied only when "Multiple" is set.
 Flatten | `flatten` | Display sub items without indentation. `true` or `false` (default). See below to know how to define sub items.
-Callback | `_callback` | A callable function that returns an array of choices. The function should return an array of `'value' => 'Label'`.
+Callback | `_callback` | A callable function that returns an array of choices. The function should return an array of `'value' => 'Label'`, or a nested array for [option groups](#option-groups).
 
 This is a sample field settings array when creating this field with code:
 
@@ -96,5 +96,45 @@ Besides the normal list of choices, you can define sub choices as follows:
 Here is how it looks:
 
 ![select with sub choices](/screenshots/select-2.png)
+
+## Option groups
+
+You can group choices with a nested array. The array key is the group label, and the nested array uses the same choice formats as a normal list:
+
+```php
+[
+    'name'    => 'Select',
+    'id'      => 'select',
+    'type'    => 'select',
+    'options' => [
+        'plain'   => 'Plain',
+        'Monkeys' => [
+            'king_kong'      => 'King Kong',
+            'curious_george' => 'Curious George',
+        ],
+        'Donkeys' => [
+            'eeyore' => 'Eeyore',
+            'gus'    => 'Gus',
+        ],
+    ],
+],
+```
+
+Choices inside a group can also use the `value` and `label` format:
+
+```php
+'Monkeys' => [
+    [
+        'value' => 'king_kong',
+        'label' => 'King Kong',
+    ],
+    [
+        'value' => 'curious_george',
+        'label' => 'Curious George',
+    ],
+],
+```
+
+An array that has both `label` and `value` keys is one choice, not a group. Groups work with both `select` and [`select_advanced`](/fields/select-advanced/). For multiple fields with option groups, saved values follow the option order.
 
 <ChoiceSingle />

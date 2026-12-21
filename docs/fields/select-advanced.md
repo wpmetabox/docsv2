@@ -19,7 +19,7 @@ Besides the [common settings](/field-settings/), this field has the following sp
 
 Name | Key | Description
 --- | --- | ---
-Choices | `options` | List of choices, each per line. If you need to set values and labels, use the format "value: Label" for each choice.<br />When using with code, this setting is an array of `'value' => 'Label'`.
+Choices | `options` | List of choices, each per line. If you need to set values and labels, use the format "value: Label" for each choice.<br />When using with code, this setting is an array of `'value' => 'Label'`. Nested arrays create [option groups](/fields/select/#option-groups).
 Multiple | `multiple` | Whether to allow select multiple values? `true` or `false` (default).
 Placeholder | `placeholder` | The placeholder text.
 Display "Toggle All" button | `select_all_none` | Display "Toggle All" button to quickly toggle choices. Applied only when "Multiple" is set.
@@ -53,5 +53,30 @@ This is a sample field settings array when creating this field with code:
     ],
 ],
 ```
+
+## Option groups
+
+`select_advanced` uses the same nested `options` format as the [`select`](/fields/select/#option-groups) field. The array key is the group label:
+
+```php
+[
+    'name'    => 'Select Advanced',
+    'id'      => 'select_advanced',
+    'type'    => 'select_advanced',
+    'options' => [
+        'plain'   => 'Plain',
+        'Monkeys' => [
+            'king_kong'      => 'King Kong',
+            'curious_george' => 'Curious George',
+        ],
+        'Donkeys' => [
+            'eeyore' => 'Eeyore',
+            'gus'    => 'Gus',
+        ],
+    ],
+],
+```
+
+For multiple fields with option groups, saved values follow the option order.
 
 <ChoiceSingle />
