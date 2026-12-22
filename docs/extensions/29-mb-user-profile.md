@@ -110,7 +110,7 @@ ID|`id`|Field group ID(s) [created for users](/extensions/mb-user-meta/), separa
 User ID|`user_id`|User ID, whose info will be edited. If not specified, the current user ID is used.
 Redirect URL|`redirect`|Redirect URL, to which users will be redirected after successful submission.
 Form ID|`form_id`|ID (HTML attribute) of the form.
-Title|`label_title`|Label for the title of the form. Default is the field group heading.
+Title|`label_title`|Label for the title of the form. If omitted, each field group keeps its heading. An empty value shows no heading. A value replaces the field group headings with one heading at the top of the form.
 Password field label|`label_password`|Label for the password input field.
 Confirm password field label|`label_password2`|Label for the confirm password input field.
 Submit button text|`label_submit`|Label for the submit button.
