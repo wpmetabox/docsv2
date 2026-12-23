@@ -77,6 +77,8 @@ This is a sample field settings array when creating this field with code:
 ],
 ```
 
+Choice values must be unique across groups. For example, `[ 'Fruit' => [ 'Apple' ], 'Veg' => [ 'Carrot' ] ]` stores both choices as `0`. Use `'apple' => 'Apple'` instead of a list of labels.
+
 For multiple fields with option groups, saved values follow the option order.
 
 <ChoiceSingle />

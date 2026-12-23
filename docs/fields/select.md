@@ -23,7 +23,7 @@ Choices | `options` | List of choices, each per line. If you need to set values 
 Multiple | `multiple` | Whether to allow select multiple values? `true` or `false` (default).
 Placeholder | `placeholder` | The placeholder text.
 Display "Toggle All" button | `select_all_none` | Display "Toggle All" button to quickly toggle choices. Applied only when "Multiple" is set.
-Flatten | `flatten` | Display sub items without indentation. `true` or `false` (default). See below to know how to define sub items.
+Flatten | `flatten` | Display sub items without indentation. `true` (default) or `false`. See below to know how to define sub items.
 Callback | `_callback` | A callable function that returns an array of choices. The function should return an array of `'value' => 'Label'`, or a nested array for [option groups](#option-groups).
 
 This is a sample field settings array when creating this field with code:
@@ -135,6 +135,8 @@ Choices inside a group can also use the `value` and `label` format:
 ],
 ```
 
-An array that has both `label` and `value` keys is one choice, not a group. Groups work with both `select` and [`select_advanced`](/fields/select-advanced/). For multiple fields with option groups, saved values follow the option order.
+An array that has both `label` and `value` keys is one choice, not a group. Choice values must be unique across groups. For example, `[ 'Fruit' => [ 'Apple' ], 'Veg' => [ 'Carrot' ] ]` stores both choices as `0`. Use `'apple' => 'Apple'` instead of a list of labels.
+
+Groups work with both `select` and [`select_advanced`](/fields/select-advanced/). For multiple fields with option groups, saved values follow the option order.
 
 <ChoiceSingle />
