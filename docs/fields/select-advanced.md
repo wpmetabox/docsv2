@@ -79,6 +79,8 @@ This is a sample field settings array when creating this field with code:
 
 Choice values must be unique across groups. For example, `[ 'Fruit' => [ 'Apple' ], 'Veg' => [ 'Carrot' ] ]` stores both choices as `0`. Use `'apple' => 'Apple'` instead of a list of labels.
 
+When `flatten` is `false`, parent and child choices are ordered and indented only when they are in the same list: both outside groups, or both inside the same group. A child in a different group from its parent keeps the declared order and is not indented.
+
 For multiple fields with option groups, saved values follow the option order.
 
 <ChoiceSingle />
