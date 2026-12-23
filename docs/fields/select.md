@@ -135,7 +135,7 @@ Choices inside a group can also use the `value` and `label` format:
 ],
 ```
 
-An array that has both `label` and `value` keys is one choice, not a group. Choice values must be unique across groups. For example, `[ 'Fruit' => [ 'Apple' ], 'Veg' => [ 'Carrot' ] ]` stores both choices as `0`. Use `'apple' => 'Apple'` instead of a list of labels.
+An array that has a `label` or a `value` key is one choice, not a group. Choice values must be unique across groups. For example, `[ 'Fruit' => [ 'Apple' ], 'Veg' => [ 'Carrot' ] ]` stores both choices as `0`. Use `'apple' => 'Apple'` instead of a list of labels.
 
 When `flatten` is `false`, parent and child choices are ordered and indented only when they are in the same list: both outside groups, or both inside the same group. A child in a different group from its parent keeps the declared order and is not indented.
 
